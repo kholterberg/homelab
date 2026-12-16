@@ -28,11 +28,12 @@ to the internet; off-LAN access goes over Tailscale.
 - [OPNsense segmentation](docs/02-opnsense-segmentation.md)
 - [Infrastructure as Code](docs/03-infrastructure-as-code.md)
 - [Visibility: SIEM, IDS and Honeypot](docs/04-visibility-siem-ids-honeypot.md)
+- [Active Directory](docs/05-active-directory-attacks.md)
 ## Roadmap
 
 - [x] Reverse proxy, internal DNS, wildcard TLS
 - [x] OPNsense as router, VLAN segmentation, isolated lab network
 - [x] Infrastructure as code: Ansible and Terraform
 - [x] Visibility: SIEM, IDS, honeypot
-- [ ] Active Directory lab
+- [X] Active Directory lab
 - [ ] Detection engineering against my own attacks
